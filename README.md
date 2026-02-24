@@ -6,3 +6,18 @@
 
 ```bash
 pip install -r requirements.txt
+```
+
+![Пример запуска скрипта](assets/example1.png)
+
+
+## Пример запуска тестов
+```
+pytest tests/ -v
+```
+
+## Пример покрытия тестами
+
+```
+pytest tests/ --cov=. --cov-report=term-missing
+```
